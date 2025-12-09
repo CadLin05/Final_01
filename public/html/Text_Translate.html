@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel = "stylesheet" href = "../css/TT.css">
+    <title>Language Translator</title>
+</head>
+<body>
+
+
+
+    <center>
+        <div class ="top_container">
+        <strong><em><h1>Language Translator</h1></em></strong>
+        <nav>
+            <button class = "nav-btn" id ="home_btn" onclick ="window.location.href = 'index.html'">Home</button>
+            <button class = "nav-btn" id ="auth_btn">Login</button>
+            <button class = "nav-btn hidden" id ="history_btn">History</button>
+            <!--history hidden unless logged in-->
+        </nav>
+        </div>
+    
+    <!--History Modal-->
+    <div id ="modal" class = "modal">
+        <span class = "close">&times;</span>
+        <div class = "modal_content">
+            <div id = "modal_txtbox">
+            <h4>Previous Translation:</h4>
+            <p id = "modal_text"></p>
+            </div>
+        </div>
+    </div>
+
+
+    <div class = "txt_translate_container">
+        <div class = "txt_box">
+            <strong><h2>Input</h2></strong>
+            <textarea id ="txt_input" placeholder = "Type text here..."></textarea>
+            
+        </div>
+
+
+
+        <div class = "txt_box">
+            <strong><h2>Output</h2></strong>
+            <div id = "txt_output" class = "output">Translated text will output here.</div>
+            <select id="out_drpdwn" name="out_drpdwn">
+        <option value = "en">English</option>
+        <option value = "es">Spanish</option>
+        <option value = "ru">Russian</option>
+        <option value = "zh-CN">Simplified Chinese</option>
+        <option value = "ja">Japanese</option>
+    </select>
+        </div>
+    </div></center>
+
+
+
+    <center><button id = "txt_translate_btn">Translate</button></center>
+    <!--Dropdown Menus-->
+
+
+    
+<script src = "../scripts/Text_Translate.js"></script>
+</body>
+</html>
+
+
+
+<!--
+<div class = "text_container">
+        <div class ="text_item">
+
+            <div id = 'text_translation'>
+        <div class = "box" id = "txt_box_in">
+            <strong><h3>Input</h3></strong>
+            <textarea rows = "5" cols ="40" id = "txt_entry">Enter text to be translated...</textarea>
+        </div>
+    </div>
+        </div>
+        <div class ="text_item">
+            <strong><h3>Output</h3></strong>
+        <div class="box", id = "txt_box_out"></div>
+        </div>
+    </div> -->
+
+
+
+<!--<select id="in_drpdwn" name="in_drpdwn">
+        <option value = "Language 1">Language 1</option>
+        <option value = "Language 2">Language 2</option>
+        <option value = "Language 3">Language 3</option>
+        <option value = "Language 4">Language 4</option>
+        <option value = "Language 5">Language 5</option>
+    </select>-->

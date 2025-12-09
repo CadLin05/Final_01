@@ -1,0 +1,27 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "Translator Server Side",
+  "homepage": "https://github.com/CadLin05/Final#readme",
+  "bugs": {
+    "url": "https://github.com/CadLin05/Final/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CadLin05/Final.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "child_process": "^1.0.2",
+    "express": "^5.1.0",
+    "mysql2": "^3.15.3",
+    "path": "^0.12.7"
+  },
+  "devDependencies": {}
+}

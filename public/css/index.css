@@ -1,0 +1,38 @@
+body{
+    background-color: tan;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.big_parent{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh;
+}
+.text_btn{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: #f5f5dc;
+    padding:20px;
+}
+.file_btn{
+    display: flex;
+    flex-direction: row;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: #f5f5dc;
+    padding:20px;
+}
+.card_container{
+    
+    gap: 100px;
+    display: flex;
+    justify-content: center;
+}
+
+.file_btn:hover, .text_btn:hover{
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    cursor:pointer;
+}
